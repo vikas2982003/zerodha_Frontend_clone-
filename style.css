@@ -1,0 +1,385 @@
+        *{
+    margin: 0%;
+    padding: 0%;
+    text-decoration: none;
+    --col: rgb(158, 158, 158);
+    --col2: rgb(99, 98, 98);
+}
+
+
+#nav-bar{
+        padding-top: 20px;
+        padding-bottom: 20px;
+        position:fixed;
+        z-index: 10000;
+        background-color: white;
+        width: 100%;
+        border: 1px solid rgb(231, 229, 229);
+        box-shadow: 0 1px 30px rgb(231, 229, 229) ;
+
+}
+#nav-bar li{
+    text-decoration: none;
+    list-style: none;
+    display: inline;
+    color: var(--col);
+    
+    
+}
+#nav-bar li{
+    margin: 15px;
+}
+
+#nav-bar .logo{
+     margin-left: 200px;
+     margin-right: 450px;
+}
+#nav-bar #nav-op{
+    margin-left: 35px;
+    font-size: 17px;
+    transition: color 0.3s, ease-in-out;
+}
+
+#nav-bar #nav-op:hover{
+    color: rgb(61, 164, 220);
+    cursor: pointer;
+}
+
+#center-img{
+    margin-top: 125px;
+    margin-bottom: 40px;
+}
+#center-h{
+    margin-left: 30px;
+    margin-left: 30px;
+    margin-bottom: 10px;
+    margin-top: 0;
+    font-size: 30px;
+}
+
+#center-c{
+    color: var(--col);
+
+    font-size: 25px;
+}
+
+#sign-up-btn{
+    height: 50px;
+    width: 250px;
+    color: aliceblue;
+    background-color: rgb(61, 164, 220);
+    border-radius: 15px;
+    margin-top: 30px;
+    border: none;
+    margin-bottom: 100px;
+}
+
+#sign-up-btn:hover{
+    background-color: rgb(93, 93, 93);
+    cursor: pointer;
+}
+
+
+   /* <!-- ----------------------------------------------------------------2nd content section -----------------------------------------------  -->
+
+ */
+
+#second-page{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+}
+   /* -- --------------------------------------2nd content section /trust section ----------------------------------------------- */
+
+#trust{
+    height: 90vh;
+    width: 40%;
+    background-color: ;
+    padding-left: 8%;
+}
+#trust-c{
+    margin: 15px ;
+}
+
+#trust-c h3{
+    color: var(--col2);
+ }
+#trust-c p{
+    color: var(--col);
+    padding: 10px;
+}
+
+
+
+   /* -- --------------------------------------2nd content section/streak secton ----------------------------------------------- */
+
+
+#streak{
+        height: 100%;
+        width: 60%;
+    background-color:;
+}
+
+#streak-upper{
+    display: block;
+    background-color: ;
+    height: 80%;
+    width: 100%;
+}
+#streak-img{
+    height: 600px ;
+    width: 650px;
+}
+#streak-lower{
+    display: block;
+    background-color: ;
+    height: 20%;
+    width: 100%;
+}
+
+#explore-btn{
+    text-decoration: none;
+    border: none;
+    background-color: white;
+    margin-left: 160px ;
+    color: rgb(61, 164, 220);
+    transition: color 0.35s ease-in-out;
+    cursor: pointer;
+}
+#explore-btn2{
+    text-decoration: none;
+    border: none;
+    background-color: white;
+    margin-left: 40px ;
+    color: rgb(61, 164, 220);
+    transition: color 0.35s ease-in-out;
+        cursor: pointer;
+
+}
+
+#explore-btn2:hover{
+    color: rgb(74, 71, 71);  
+}
+#explore-btn:hover{
+    color: rgb(74, 71, 71);  
+}
+
+
+   /* <!-- ------------------------image section------------------------- --> */
+
+
+   #img-sec{
+    width: 100%;
+    height: 8vh;
+    text-align: center;
+    align-items: center;
+   }
+   
+   #img-sec a img {
+    height: 80%;
+    width: 45%;
+   
+   }
+
+
+   /* ----------------unbeat section---------------------- */
+
+#unbeat{
+    height: 18vh;
+    width: 100%;
+    background-color: qua;
+    display: flex;
+    margin-top: 120px;
+    
+  
+}
+#unbeat-one{
+    height: 100%;
+    width: 45%;
+    /* background-color: yellow; */
+    margin-left: 200px;
+  
+}
+#unbeat-one p{
+color: var(--col2);
+}
+#see-pricing{
+    text-decoration: none;
+    border: none;
+    background-color: white;
+    margin-left: 40px ;
+    color: rgb(61, 164, 220);
+    transition: color 0.35s ease-in-out;
+    cursor: pointer;
+}
+#see-pricing:hover{
+color: rgb(74, 71, 71);  
+}
+#unbeat-two{
+    height: 100%;
+    width: 55%;
+   
+}
+#img-o{
+    height: 80%;
+    width: 800px;
+    margin-top: 30px;
+
+}
+/* 
+----------------------------varsity section----------------- */
+
+#varsity{
+    width: 100%;
+    height: 80vh;
+    
+    display: flex;
+}
+#varsity-img{
+    width: 50%;
+    height: 80vh;
+    /* padding-top:150px ;
+    margin-left: 200px; */
+    align-items: center;       
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right:100px ;
+
+}
+#varsity-c{
+    width: 50%;
+    height: 80vh;
+
+    padding-top:120px ;
+}
+
+#varsity-img a img{
+    width: 440px;
+    height: 300px;
+}
+
+
+#varsity-btn{
+        text-decoration: none;
+    border: none;
+    background-color: white;
+    color: rgb(61, 164, 220);
+    transition: color 0.35s ease-in-out;
+    cursor: pointer;
+}
+
+
+#varsity-btn:hover{
+     color: rgb(74, 71, 71);  
+
+}
+
+/* --------------------------open section------------------------ */
+#open{
+    width: 100%;
+    height: 25vh;
+}
+/* ------------------footer section------------------------------ */
+#footer{
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    color: var(--col2);
+}
+#footer h3{
+    color: var(--col2);
+
+}
+
+#footer1{
+    width: 14%;
+    height: 100%;
+}
+#footer2{
+    width: 16%;
+    height: 100%;
+
+
+}
+#footer3{
+    width: 14%;
+    height: 100%;
+
+}
+#footer4{
+    width: 14%;
+    height: 100%;
+}
+#footer5{
+    width: 14%;
+    height: 100%;
+}
+#footer6{
+    width: 14%;
+    height: 100%;
+}
+#footer7{
+    width: 14%;
+    height: 100%;
+
+}
+
+/* -------------------------licence section------------------------ */
+
+#licence{
+    /* width: 100%; */
+    height: 35vh;
+    margin-left: 200px;
+    margin-right: 200px;
+    color: var(--col2);
+
+}
+#licence p{
+    font-size: 12px;
+}
+
+/* =================================signup page css========================== */
+
+#coin{
+    background-color: aq
+    width: 100%;
+    height: 55vh;
+    display: flex;
+    margin-top: 100px;
+}
+#coin1{
+ 
+    width: 50%;
+    height: 55vh;
+    display: flex;
+   
+    justify-content: end;
+}
+#coin2{
+    background-color: seagre
+    width: 100%;
+    height: 55vh;
+}
+
+#box{
+    height:53px ;
+    width: 400px;
+    border: 0.7px solid black;
+        display: flex;
+    align-items: center;
+}
+
+#input-area{
+    margin-left: 100px;
+}
+
+
+#invest{
+    width: 100%;
+    height: 50vh;
+    background-color: aqua;
+
+}
+
+
